@@ -2,6 +2,7 @@
 
 I'm your average IT guy learning code.
 Currently working on learning **HTML**, **CSS**, and a bit of **Python**.
+Learning languages has been *mostly* put to the side as I focus on other work.
 
 ## My Skill Set
 
@@ -11,10 +12,6 @@ My current skills primarily consist of being a sysadmin, learning languages on t
 - Python (very beginner syntax)
 - HTML (learning)
 - CSS (learning)
-
-## My IDE of choice
-### The only correct answer:
-<img src="https://github.com/pastery1744/pastery1744/blob/primary/visual-studio-code-logo.png" style="height:2em; vertical-align:middle;" alt="Visual Studio Code logo">
 
 <!--
 **pastery1744/pastery1744** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
