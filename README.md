@@ -3,7 +3,11 @@
 I'm your average IT guy learning code.
 Currently working on learning **HTML**, **CSS**, and a bit of **Python**.
 Learning languages has been *mostly* put to the side as I focus on other work.
+
+## AI Disclaimer
 Yes, most of my stuff is AI/vibecoded - these one-off projects are usually for my personal use, no one is using them, so what does it matter?
+If it bothers you enough, which is okay, do not use my projects.
+I appreciate understanding.
 
 ## My Skill Set
 
